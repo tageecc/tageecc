@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
 <title id="title">tageecc — 3D contribution activity</title>
-<desc id="desc">7,356 GitHub contributions from 2025-11-30 to 2026-11-29. One solid voxel per day; its height and shade show the activity level. Static preview.</desc>
+<desc id="desc">7,363 GitHub contributions from 2025-11-30 to 2026-11-30. One solid voxel per day; its height and shade show the activity level. Static preview.</desc>
 <rect width="1200" height="360" rx="8" fill="#0b1015"/>
 <g fill="#a3b4c5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
-<text x="36" y="34">tageecc / 2025-11-30 — 2026-11-29</text>
-<text x="1164" y="34" text-anchor="end">7,356 contributions · 246 active days</text>
+<text x="36" y="34">tageecc / 2025-11-30 — 2026-11-30</text>
+<text x="1164" y="34" text-anchor="end">7,363 contributions · 248 active days</text>
 </g>
 <g transform="translate(618.938 199.080) scale(1.34962)">
-<g data-date="2026-11-29" data-count="0"><title>2026-11-29: 0 contributions</title>
-<path d="M309.252,-74.550 L320.228,-75.968 L322.454,-68.974 L311.477,-67.556 Z" fill="rgb(56,63,73)" stroke="rgb(56,63,73)" stroke-width=".25" stroke-linejoin="round"/>
-<path d="M311.477,-66.169 L309.252,-73.163 L309.252,-74.550 L311.477,-67.556 Z" fill="rgb(28,32,37)" stroke="rgb(28,32,37)" stroke-width=".25" stroke-linejoin="round"/>
-<path d="M322.454,-67.587 L311.477,-66.169 L311.477,-67.556 L322.454,-68.974 Z" fill="rgb(36,41,47)" stroke="rgb(36,41,47)" stroke-width=".25" stroke-linejoin="round"/>
+<g data-date="2026-11-29" data-count="4"><title>2026-11-29: 4 contributions</title>
+<path d="M309.252,-80.485 L320.228,-81.902 L322.454,-74.909 L311.477,-73.491 Z" fill="rgb(7,117,86)" stroke="rgb(7,117,86)" stroke-width=".25" stroke-linejoin="round"/>
+<path d="M311.477,-66.169 L309.252,-73.163 L309.252,-80.485 L311.477,-73.491 Z" fill="rgb(4,60,44)" stroke="rgb(4,60,44)" stroke-width=".25" stroke-linejoin="round"/>
+<path d="M322.454,-67.587 L311.477,-66.169 L311.477,-73.491 L322.454,-74.909 Z" fill="rgb(5,75,56)" stroke="rgb(5,75,56)" stroke-width=".25" stroke-linejoin="round"/>
 </g>
 <g data-date="2026-11-01" data-count="5"><title>2026-11-01: 5 contributions</title>
 <path d="M258.288,-73.902 L269.265,-75.320 L271.490,-68.326 L260.513,-66.909 Z" fill="rgb(7,117,86)" stroke="rgb(7,117,86)" stroke-width=".25" stroke-linejoin="round"/>
@@ -26,6 +26,11 @@
 <path d="M271.029,-82.870 L282.006,-84.288 L284.231,-77.294 L273.254,-75.876 Z" fill="rgb(6,185,130)" stroke="rgb(6,185,130)" stroke-width=".25" stroke-linejoin="round"/>
 <path d="M273.254,-61.232 L271.029,-68.226 L271.029,-82.870 L273.254,-75.876 Z" fill="rgb(3,95,66)" stroke="rgb(3,95,66)" stroke-width=".25" stroke-linejoin="round"/>
 <path d="M284.231,-62.650 L273.254,-61.232 L273.254,-75.876 L284.231,-77.294 Z" fill="rgb(4,119,83)" stroke="rgb(4,119,83)" stroke-width=".25" stroke-linejoin="round"/>
+</g>
+<g data-date="2026-11-30" data-count="4"><title>2026-11-30: 4 contributions</title>
+<path d="M311.834,-72.367 L322.811,-73.785 L325.036,-66.791 L314.059,-65.373 Z" fill="rgb(7,117,86)" stroke="rgb(7,117,86)" stroke-width=".25" stroke-linejoin="round"/>
+<path d="M314.059,-58.051 L311.834,-65.045 L311.834,-72.367 L314.059,-65.373 Z" fill="rgb(4,60,44)" stroke="rgb(4,60,44)" stroke-width=".25" stroke-linejoin="round"/>
+<path d="M325.036,-59.469 L314.059,-58.051 L314.059,-65.373 L325.036,-66.791 Z" fill="rgb(5,75,56)" stroke="rgb(5,75,56)" stroke-width=".25" stroke-linejoin="round"/>
 </g>
 <g data-date="2026-10-25" data-count="4"><title>2026-10-25: 4 contributions</title>
 <path d="M245.547,-72.257 L256.524,-73.675 L258.749,-66.681 L247.772,-65.263 Z" fill="rgb(7,117,86)" stroke="rgb(7,117,86)" stroke-width=".25" stroke-linejoin="round"/>
